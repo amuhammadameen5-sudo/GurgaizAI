@@ -1,0 +1,2 @@
+# GurgaizAI
+AI is Gurgaiz
